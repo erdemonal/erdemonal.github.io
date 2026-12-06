@@ -97,22 +97,21 @@ body {
     overflow: hidden
 }
 
-h1 { font-size: 2.25rem; margin: 0 0 .5rem; font-weight: 400 }
+h1 { font-size: 2.25rem; margin: 0 0 .5rem; font-weight: 400; line-height: 1.2 }
 h2 { font-size: 1.45rem; margin: 0 0 .55rem; font-weight: 700; line-height: 1.25 }
 h1, h2, h3 { text-align: left }
 
 .header { padding: 20px 40px 0 }
 
-.name-badge { line-height: 1.2 }
 .intro { margin: 0 }
 .intro p { margin: 0 0 .4em }
 .intro p:last-child { margin-bottom: 0 }
 
 .section { margin-bottom: 28px }
-#home-view .section:last-child { margin-bottom: 0 }
-#home-view .section:last-child > .project-description { margin-bottom: 0 }
+#main .section:last-child { margin-bottom: 0 }
+#main .section:last-child > .project-description { margin-bottom: 0 }
 
-.content-link, .social-text-link {
+.content-link, .contact-link {
     font-family: var(--font-mono);
     font-size: .9em;
     color: var(--accent);
@@ -120,9 +119,9 @@ h1, h2, h3 { text-align: left }
     overflow-wrap: anywhere
 }
 
-a.content-link:hover, a.social-text-link:hover { color: red }
+a.content-link:hover, a.contact-link:hover { color: red }
 
-.social-icons { text-align: center; margin: 16px 0 18px; padding: 0 40px }
+.contact { text-align: center; margin: 16px 0 18px; padding: 0 40px }
 
 #main { padding: 0 40px 24px }
 
@@ -207,7 +206,7 @@ abbr { text-decoration: none; cursor: help }
         margin-right: -18px
     }
     .research-interests-caption { padding: 0 18px }
-    .social-icons { padding: 0 18px; margin: 14px 0 16px }
+    .contact { padding: 0 18px; margin: 14px 0 16px }
     .section { margin-bottom: 22px }
     h1 { font-size: 1.85rem }
 }
